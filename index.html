@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Microsoft — AI Strategiyasidagi Fundamental O'zgarish | Premium Tahlil</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.cdnfonts.com">
+  <link href="https://fonts.cdnfonts.com/css/geist" rel="stylesheet">
+  <style>
+    :root {
+      --accent-light: #0ea5a4;
+      --accent-dark: #14b8a6;
+      --bg-light: #fafafa;
+      --bg-dark: #0f172a;
+      --card-light: rgba(255,255,255,0.95);
+      --card-dark: rgba(30,41,59,0.95);
+      --text-light: #1e293b;
+      --text-dark: #e2e8f0;
+      --border-light: #e2e8f0;
+      --border-dark: #334155;
+    }
+    
+    @layer base {
+      html, body { 
+        font-family: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+    }
+    
+    .glass-light {
+      background: linear-gradient(135deg, rgba(255,255,255,0.95), rgba(248,250,252,0.9));
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(226,232,240,0.8);
+    }
+    
+    .glass-dark {
+      background: linear-gradient(135deg, rgba(30,41,59,0.95), rgba(15,23,42,0.9));
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(51,65,85,0.6);
+    }
+    
+    .gradient-accent {
+      background: linear-gradient(135deg, #0ea5a4 0%, #14b8a6 50%, #06b6d4 100%);
+    }
+    
+    .hover-lift {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .hover-lift:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+    
+    .animate-fade-in {
+      animation: fadeIn 0.6s ease-in;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .tag-hover {
+      transition: all 0.2s ease;
+    }
+    
+    .tag-hover:hover {
+      transform: scale(1.05);
+    }
+    
+    pre code {
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: 'Geist Mono', 'Courier New', monospace;
+    }
+    
+    .theme-toggle {
+      position: relative;
+      width: 60px;
+      height: 30px;
+      background: #cbd5e1;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    
+    .theme-toggle::after {
+      content: '☀️';
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      width: 24px;
+      height: 24px;
+      background: white;
+      border-radius: 50%;
+      transition: transform 0.3s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+    
+    .theme-toggle.dark {
+      background: #334155;
+    }
+    
+    .theme-toggle.dark::after {
+      content: '🌙';
+      transform: translateX(30px);
+    }
+    
+    .stat-card {
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .stat-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: left 0.5s;
+    }
+    
+    .stat-card:hover::before {
+      left: 100%;
+    }
+  </style>
+</head>
+<body class="antialiased leading-relaxed transition-colors duration-300">
+  <div class="min-h-screen flex items-center justify-center p-4 md:p-8">
+    <article class="max-w-5xl w-full mx-auto animate-fade-in">
+      
+      <!-- Hero Header with Enhanced Design -->
+      <header class="rounded-3xl p-8 md:p-12 mb-8 shadow-2xl hover-lift relative overflow-hidden" id="headerCard">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-teal-400/20 to-cyan-500/20 rounded-full blur-3xl"></div>
+        
+        <div class="relative flex flex-col md:flex-row items-start gap-8">
+          <div class="flex-shrink-0 w-20 h-20 md:w-24 md:h-24 rounded-2xl gradient-accent flex items-center justify-center text-white text-3xl md:text-4xl font-bold shadow-xl">
+            AI
+          </div>
+          
+          <div class="flex-1">
+            <div class="flex items-center gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-red-500 text-white animate-pulse">MUHIM YANGILIK</span>
+              <span class="text-sm opacity-70" id="dateText">6 Noyabr, 2025</span>
+            </div>
+            
+            <h1 class="text-3xl md:text-5xl font-black leading-tight mb-4 bg-gradient-to-r from-teal-600 to-cyan-600 bg-clip-text text-transparent">
+              Microsoft: Sun'iy Intellekt Strategiyasida Revolyutsion O'zgarish — OpenAI Monopoliyasidan Mustaqil Yo'nalishga O'tish
+            </h1>
+            
+            <p class="text-base md:text-lg mb-6 leading-relaxed opacity-90">
+              Texnologiya olamidagi eng muhim va strategik jihatdan ahamiyatli xabar — Microsoft korporatsiyasi o'zining sun'iy intellekt rivojlanish strategiyasini tubdan yangilab, OpenAI platformasiga bog'liqlikdan qochib, mustaqil ichki (proprietary) AI modellari, infrastruktura va korporativ ekotizimlarni yaratish yo'lini tanladi. Bu faqat texnologik yo'nalish emas — bu global IT sanoatidagi kuch va ta'sir darajasini aks ettiruvchi strategik qaror.
+            </p>
+            
+            <div class="flex flex-wrap gap-3">
+              <span class="tag-hover inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold shadow-md cursor-pointer" id="tag1">#Microsoft</span>
+              <span class="tag-hover inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold shadow-md cursor-pointer" id="tag2">#ArtificialIntelligence</span>
+              <span class="tag-hover inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold shadow-md cursor-pointer" id="tag3">#TechStrategy</span>
+              <span class="tag-hover inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold shadow-md cursor-pointer" id="tag4">#Innovation</span>
+              <span class="tag-hover inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-semibold shadow-md cursor-pointer" id="tag5">#CloudComputing</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Theme Toggle -->
+        <div class="absolute top-6 right-6">
+          <div class="theme-toggle" id="themeToggle"></div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <section class="rounded-3xl p-8 md:p-12 shadow-xl" id="mainCard">
+        
+        <h2 class="text-2xl md:text-3xl font-black mb-6 flex items-center gap-3">
+          <span class="w-2 h-8 gradient-accent rounded-full"></span>
+          Vaziyatning Fundamental Tahlili — Nima Yuz Berayapti?
+        </h2>
+        
+        <p class="text-lg mb-6 leading-relaxed">
+          Microsoft korporatsiyasi strategik qaror qabul qildi: OpenAI bilan joriy hamkorlik davom ettirilsa-da, kompaniya endi <strong class="font-bold">mustaqil, ichki AI modellarini ishlab chiqish, korporativ infrastrukturalarni kuchaytirish va vertikal integratsiyani chuqurlashtirish</strong> yo'lini tanladi. Bu qaror oddiy texnologik yangilanish emas — bu global raqobat makonida pozitsiyani mustahkamlash, ma'lumotlar ustidan to'liq nazorat o'rnatish va uzoq muddatli strategik mustaqillikni ta'minlash uchun qabul qilingan fundamental qadam hisoblanadi.
+        </p>
+
+        <!-- Key Insights Grid -->
+        <div class="grid md:grid-cols-2 gap-6 mb-8">
+          <div class="stat-card rounded-2xl p-6 shadow-lg hover-lift" id="card1">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl gradient-accent flex items-center justify-center text-white text-xl font-bold shadow-lg">1</div>
+              <div>
+                <h3 class="font-bold text-xl mb-3">Strategik Yo'nalishlar va Prioritetlar</h3>
+                <ul class="space-y-3 text-base leading-relaxed">
+                  <li class="flex items-start gap-2">
+                    <span class="text-teal-500 font-bold">▸</span>
+                    <span><strong>Proprietary AI modellari:</strong> Microsoft o'z ichki sun'iy intellekt modellarini noldan ishlab chiqish va rivojlantirishga katta investitsiyalar yo'naltiryapti.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-teal-500 font-bold">▸</span>
+                    <span><strong>Vertikal integratsiya:</strong> Office 365, Microsoft 365, Azure Cloud, Dynamics va boshqa mahsulotlarda AI imkoniyatlarini chuqur integratsiyalash.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-teal-500 font-bold">▸</span>
+                    <span><strong>Global raqobat:</strong> Google (Gemini), Meta (LLaMA), Amazon (AWS AI), Anthropic va boshqa gigantlar bilan kurash yangi bosqichga o'tyapti.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="stat-card rounded-2xl p-6 shadow-lg hover-lift" id="card2">
+            <div class="flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl gradient-accent flex items-center justify-center text-white text-xl font-bold shadow-lg">2</div>
+              <div>
+                <h3 class="font-bold text-xl mb-3">Dasturchilar va Texnik Jamoalar Uchun Imkoniyatlar</h3>
+                <ul class="space-y-3 text-base leading-relaxed">
+                  <li class="flex items-start gap-2">
+                    <span class="text-teal-500 font-bold">▸</span>
+                    <span><strong>Yangi API ekotizimi:</strong> RESTful, GraphQL va gRPC protokollari orqali model integratsiyasi — SDK va tooling kengayadi.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-teal-500 font-bold">▸</span>
+                    <span><strong>Hybrid deployment:</strong> On-premise, Azure Cloud va hybrid deployment variantlari korporativ mijozlar uchun mavjud bo'ladi.</span>
+                  </li>
+                  <li class="flex items-start gap-2">
+                    <span class="text-teal-500 font-bold">▸</span>
+                    <span><strong>Developer experience:</strong> GitHub Copilot, Azure AI Studio va Visual Studio integratsiyalari yangi darajaga o'tadi.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-2xl p-6 mb-8 shadow-md" id="quoteCard">
+          <p class="text-xl md:text-2xl font-semibold italic leading-relaxed">
+            "Sun'iy intellekt texnologiyalari ustidan to'liq nazorat — bu faqat texnologik ustunlik emas, balki strategik mustaqillik, ma'lumotlar suverenitetini ta'minlash va uzoq muddatli raqobat ustunligini saqlab qolish kafolatdir."
+          </p>
+          <p class="mt-3 text-sm opacity-70">— Texnologiya strateglari fikridan</p>
+        </div>
+
+        <hr class="my-8 border-t opacity-20" />
+
+        <h3 class="text-2xl font-black mb-6 flex items-center gap-3">
+          <span class="w-2 h-8 gradient-accent rounded-full"></span>
+          Sanoat va Ekotizimga Ta'siri: Qisqa va Uzoq Muddatli Prognozlar
+        </h3>
+        
+        <p class="text-lg mb-6 leading-relaxed">
+          Bu strategik qaror IT sanoatiga ko'p qirrali ta'sir ko'rsatadi. Qisqa muddatda — raqobat dinamikasi o'zgaradi, bozor ulushi kurashlari intensivlashadi va yangi hamkorliklar paydo bo'ladi. Uzoq muddatda esa — platformalar mustaqilligi, ma'lumotlar suverenitetini ta'minlash, korporativ mijozlar uchun xizmat modellari va vertikal integratsiya strategiyalari yangi standartlarga moslashadi.
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-6 mb-8">
+          <div class="stat-card rounded-xl p-6 shadow-md hover-lift" id="impactCard1">
+            <div class="w-12 h-12 mb-4 rounded-lg gradient-accent flex items-center justify-center text-white text-2xl">💼</div>
+            <h4 class="font-bold text-lg mb-2">Biznes va Monetizatsiya</h4>
+            <p class="text-sm leading-relaxed opacity-90">Litsenziya modellari, SaaS takliflari, korporativ paketlar va API narxlash strategiyalari yangi prinsiplar asosida qayta ishlanadi — bu esa global bozorda yangi imkoniyatlar yaratadi.</p>
+          </div>
+          
+          <div class="stat-card rounded-xl p-6 shadow-md hover-lift" id="impactCard2">
+            <div class="w-12 h-12 mb-4 rounded-lg gradient-accent flex items-center justify-center text-white text-2xl">👨‍💻</div>
+            <h4 class="font-bold text-lg mb-2">Dasturchilar va Ekotizim</h4>
+            <p class="text-sm leading-relaxed opacity-90">Yangi API SDK, CLI tooling, dokumentatsiya portallari va developer community platformalari — integratsiya imkoniyatlari va texnik qo'llab-quvvatlash darajasi keskin oshadi.</p>
+          </div>
+          
+          <div class="stat-card rounded-xl p-6 shadow-md hover-lift" id="impactCard3">
+            <div class="w-12 h-12 mb-4 rounded-lg gradient-accent flex items-center justify-center text-white text-2xl">👥</div>
+            <h4 class="font-bold text-lg mb-2">Foydalanuvchilar va Xavfsizlik</h4>
+            <p class="text-sm leading-relaxed opacity-90">Ma'lumotlar maxfiyligi, GDPR va CCPA compliance, model transparency, xizmat sifati SLA lari va personalizatsiya darajasi yangi standartlarga moslashadi.</p>
+          </div>
+        </div>
+
+        <hr class="my-8 border-t opacity-20" />
+
+        <h3 class="text-2xl font-black mb-6 flex items-center gap-3">
+          <span class="w-2 h-8 gradient-accent rounded-full"></span>
+          Amaliy Kod Namunasi — Python SDK Integratsiyasi
+        </h3>
+        
+        <p class="text-base mb-4 leading-relaxed">
+          Quyida Microsoft ning yangi ichki AI modellariga murojaat qilish uchun mo'ljallangan tasavvuriy Python SDK integratsiyasi namunasi keltirilgan. Bu kod — kelajakda paydo bo'lishi mumkin bo'lgan API arxitekturasini ko'rsatuvchi ilustrativ misol:
+        </p>
+        
+        <pre class="rounded-2xl p-6 shadow-lg overflow-auto mb-4" id="codeBlock"><code>"""
+Microsoft Internal AI Platform SDK — Integratsiya Namunasi
+Versiya: 1.0.0 (Tasavvuriy)
+"""
+
+import requests
+from typing import Dict, Optional, List
+import json
+
+class MicrosoftAIClient:
+    """Microsoft ichki AI modellari bilan ishlash uchun SDK client"""
+    
+    BASE_URL = "https://api.microsoft.com/ai/v2"
+    
+    def __init__(self, api_key: str, region: str = "us-east"):
+        self.api_key = api_key
+        self.region = region
+        self.session = requests.Session()
+        self.session.headers.update({
+            "Authorization": f"Bearer {self.api_key}",
+            "Content-Type": "application/json",
+            "X-Region": self.region,
+            "X-Client-SDK": "python-sdk-1.0.0"
+        })
+    
+    def generate_completion(
+        self, 
+        prompt: str, 
+        model: str = "microsoft-internal-xl-v2",
+        max_tokens: int = 500,
+        temperature: float = 0.7,
+        top_p: float = 0.95,
+        stream: bool = False
+    ) -> Dict:
+        """
+        AI model orqali text generation
+        
+        Args:
+            prompt: Kiruvchi matn
+            model: Model identifikatori
+            max_tokens: Maksimal token soni
+            temperature: Creativity darajasi (0.0-1.0)
+            top_p: Nucleus sampling parametri
+            stream: Stream mode yoqish/o'chirish
+        
+        Returns:
+            Dict: API response natijasi
+        """
+        endpoint = f"{self.BASE_URL}/completions"
+        
+        payload = {
+            "model": model,
+            "prompt": prompt,
+            "parameters": {
+                "max_tokens": max_tokens,
+                "temperature": temperature,
+                "top_p": top_p,
+                "stream": stream
+            },
+            "metadata": {
+                "request_id": self._generate_request_id(),
+                "timestamp": self._get_timestamp()
+            }
+        }
+        
+        try:
+            response = self.session.post(endpoint, json=payload, timeout=30)
+            response.raise_for_status()
+            return response.json()
+        except requests.exceptions.RequestException as e:
+            return {"error": str(e), "status": "failed"}
+    
+    def _generate_request_id(self) -> str:
+        """Unique request ID generatsiya qilish"""
+        import uuid
+        return str(uuid.uuid4())
+    
+    def _get_timestamp(self) -> str:
+        """ISO format timestamp"""
+        from datetime import datetime
+        return datetime.utcnow().isoformat()
+
+
+# Amaliy foydalanish namunasi
+if __name__ == "__main__":
+    # Client yaratish
+    client = MicrosoftAIClient(
+        api_key="YOUR_MICROSOFT_AI_API_KEY_HERE",
+        region="eu-west"
+    )
+    
+    # Text generation so'rovi
+    prompt = """
+    Sizdan Microsoft ning yangi AI strategiyasi haqida qisqacha,
+    lekin keng qamrovli tahlil tayyorlash so'raladi. Asosiy yo'nalishlar,
+    texnologik ustunliklar va bozor pozitsiyasiga ta'sirini ko'rsating.
+    """
+    
+    result = client.generate_completion(
+        prompt=prompt,
+        model="microsoft-internal-xl-v2",
+        max_tokens=600,
+        temperature=0.8
+    )
+    
+    if "error" not in result:
+        print("✓ Generation muvaffaqiyatli:")
+        print(json.dumps(result, indent=2, ensure_ascii=False))
+    else:
+        print("✗ Xatolik yuz berdi:", result["error"])</code></pre>
+
+        <p class="text-xs opacity-60 mb-8">
+          <strong>Muhim eslatma:</strong> Yuqoridagi kod — ilustrativ namuna bo'lib, real production muhitida endpoint URL lar, autentifikatsiya mexanizmlari, rate limiting, retry logika va error handling Microsoft rasmiy hujjatlariga muvofiq yanada murakkab tuzilishga ega bo'ladi.
+        </p>
+
+        <hr class="my-8 border-t opacity-20" />
+
+        <h3 class="text-2xl font-black mb-6 flex items-center gap-3">
+          <span class="w-2 h-8 gradient-accent rounded-full"></span>
+          Dasturchilar Uchun Strategik Maslahatlar va Best Practices
+        </h3>
+        
+        <div class="space-y-6">
+          <div class="rounded-xl p-6 shadow-md" id="tipCard1">
+            <h4 class="font-bold text-lg mb-3 flex items-center gap-2">
+              <span class="text-2xl">📚</span>
+              1. API Versiyalash va Migration Strategiyalari
+            </h4>
+            <p class="text-base leading-relaxed">
+              Microsoft yangi API versiyalarini chiqarayotganda — semantic versioning prinsiplarini kuzatish, breaking changes larni diqqat bilan o'rganish, va migration guide lar bilan ishlash juda muhim. Deprecation timeline larni doimiy monitoring qiling va backward compatibility ni ta'minlang.
+            </p>
+          </div>
+          
+          <div class="rounded-xl p-6 shadow-md" id="tipCard2">
+            <h4 class="font-bold text-lg mb-3 flex items-center gap-2">
+              <span class="text-2xl">🔒</span>
+              2. Ma'lumotlar Xavfsizligi va Compliance
+            </h4>
+            <p class="text-base leading-relaxed">
+              Ichki modellar va korporativ deployment senariylarda — data sovereignty, GDPR/CCPA compliance, PII (Personally Identifiable Information) himoyasi, encryption at rest/in transit, audit logging va access control mexanizmlarini jiddiy qabul qilish zarur. Zero-trust architecture prinsiplarini qo'llang.
+            </p>
+          </div>
+          
+          <div class="rounded-xl p-6 shadow-md" id="tipCard3">
+            <h4 class="font-bold text-lg mb-3 flex items-center gap-2">
+              <span class="text-2xl">⚡</span>
+              3. Performance Optimization va Cost Management
+            </h4>
+            <p class="text-base leading-relaxed">
+              AI model inference operatsiyalari resurs-intensiv va qimmat bo'lishi mumkin. Request batching, intelligent caching (Redis, Memcached), model quantization (INT8/FP16), prompt engineering optimization va token usage monitoring texnikalarini qo'llash — cost efficiency ni sezilarli darajada oshiradi.
+            </p>
+          </div>
+          
+          <div class="rounded-xl p-6 shadow-md" id="tipCard4">
+            <h4 class="font-bold text-lg mb-3 flex items-center gap-2">
+              <span class="text-2xl">🎯</span>
+              4. Monitoring, Observability va Error Handling
+            </h4>
+            <p class="text-base leading-relaxed">
+              Production muhitda — comprehensive logging, distributed tracing (OpenTelemetry), metrics collection (Prometheus, Grafana), alerting, incident management va graceful degradation strategiyalarini amalga oshiring. AI modellarning reliability ni ta'minlash uchun circuit breaker pattern va fallback mexanizmlarini joriy qiling.
+            </p>
+          </div>
+        </div>
+
+        <hr class="my-8 border-t opacity-20" />
+
+        <div class="rounded-2xl p-8 shadow-lg" id="summaryCard">
+          <h4 class="text-xl font-black mb-4 flex items-center gap-2">
+            <span class="text-2xl">📢</span>
+            Telegram/Ijtimoiy Tarmoqlar Uchun Qisqa Xulosa
+          </h4>
+          <p class="text-base leading-relaxed mb-6">
+            Microsoft korporatsiyasi o'zining sun'iy intellekt rivojlanish strategiyasini fundamental darajada yangiladi: kompaniya endi OpenAI platformasiga haddan tashqari bog'liqlikdan qochib, mustaqil ichki AI modellari, infrastruktura va ekotizimlarni yaratish yo'lini tanladi. Bu qaror — AI sanoatida yangi, mustaqil va vertikal integratsiyalashgan bosqichning boshlanishidan dalolat beradi. Dasturchilar, biznes rahbarlar va texnologiya ishqibozlari uchun esa — bu yangi imkoniyatlar, innovatsion yechimlar va professional o'sish uchun ulkan maydon ochadi.
+          </p>
+          
+          <div class="flex flex-wrap gap-3">
+            <button id="copyBtn" class="px-6 py-3 rounded-xl gradient-accent text-white font-bold shadow-lg hover:shadow-xl transition-all hover:scale-105">
+              📋 Postni Nusxalash
+            </button>
+            <button id="shareBtn" class="px-6 py-3 rounded-xl border-2 font-bold shadow-md hover:shadow-lg transition-all hover:scale-105" style="border-color: var(--accent-light);">
+              📤 Ulashish
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-8 text-sm opacity-60 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <strong>Manba:</strong> Global texnologiya yangiliklari, sanoat tahlillari va ekspert fikrlaridan umumlashtirilgan ma'lumot
+          </div>
+          <div class="flex items-center gap-2">
+            <span>📊</span>
+            <span>Premium Tahlil Versiyasi</span>
+          </div>
+        </div>
+
+      </section>
+
+      <footer class="mt-8 text-center text-sm opacity-60 py-6">
+        <p>&copy; 2025 — IT Yangiliklar va Texnologiya Tahlillari</p>
+        <p class="mt-2">Jahongir Aka Professional uslubida tayyorlandi 🚀</p>
+      </footer>
+      
+    </article>
+  </div>
+
+  <script>
+    // Theme management
+    const themeToggle = document.getElementById('themeToggle');
+    const body = document.body;
+    const html = document.documentElement;
+    
+    // Check saved theme
+    let isDark = localStorage.getItem('theme') === 'dark';
+    
+    function applyTheme(dark) {
+      if (dark) {
+        body.style.backgroundColor = '#0f172a';
+        body.style.color = '#e2e8f0';
+        themeToggle.classList.add('dark');
+        
+        // Cards
+        document.getElementById('headerCard').className = 'glass-dark rounded-3xl p-8 md:p-12 mb-8 shadow-2xl hover-lift relative overflow-hidden';
+        document.getElementById('mainCard').className = 'glass-dark rounded-3xl p-8 md:p-12 shadow-xl';
+        
+        // All stat cards
+        ['card1', 'card2', 'impactCard1', 'impactCard2', 'impactCard3', 'tipCard1', 'tipCard2', 'tipCard3', 'tipCard4', 'quoteCard', 'summaryCard'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) {
+            el.style.backgroundColor = 'rgba(30,41,59,0.6)';
+            el.style.borderColor = 'rgba(51,65,85,0.6)';
+          }
+        });
+        
+        // Code block
+        document.getElementById('codeBlock').style.backgroundColor = '#1e293b';
+        document.getElementById('codeBlock').style.color = '#e2e8f0';
+        
+        // Tags
+        ['tag1', 'tag2', 'tag3', 'tag4', 'tag5'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) {
+            el.style.backgroundColor = 'rgba(51,65,85,0.8)';
+            el.style.color = '#f1f5f9';
+          }
+        });
+        
+      } else {
+        body.style.backgroundColor = '#fafafa';
+        body.style.color = '#1e293b';
+        themeToggle.classList.remove('dark');
+        
+        // Cards
+        document.getElementById('headerCard').className = 'glass-light rounded-3xl p-8 md:p-12 mb-8 shadow-2xl hover-lift relative overflow-hidden';
+        document.getElementById('mainCard').className = 'glass-light rounded-3xl p-8 md:p-12 shadow-xl';
+        
+        // All stat cards
+        ['card1', 'card2', 'impactCard1', 'impactCard2', 'impactCard3', 'tipCard1', 'tipCard2', 'tipCard3', 'tipCard4', 'quoteCard', 'summaryCard'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) {
+            el.style.backgroundColor = 'rgba(255,255,255,0.95)';
+            el.style.borderColor = 'rgba(226,232,240,0.8)';
+          }
+        });
+        
+        // Code block
+        document.getElementById('codeBlock').style.backgroundColor = '#1e293b';
+        document.getElementById('codeBlock').style.color = '#e2e8f0';
+        
+        // Tags
+        ['tag1', 'tag2', 'tag3', 'tag4', 'tag5'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) {
+            el.style.backgroundColor = '#f1f5f9';
+            el.style.color = '#334155';
+          }
+        });
+      }
+    }
+    
+    // Apply initial theme
+    applyTheme(isDark);
+    
+    // Toggle theme
+    themeToggle.addEventListener('click', () => {
+      isDark = !isDark;
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+      applyTheme(isDark);
+    });
+    
+    // Copy functionality
+    const telegramPost = `💥 MICROSOFT: AI STRATEGIYASIDA REVOLYUTSION O'ZGARISH!
+
+Microsoft korporatsiyasi o'zining sun'iy intellekt rivojlanish strategiyasini tubdan yangiladi va endi OpenAI platformasiga haddan tashqari bog'liqlikdan qochib, mustaqil ichki AI modellarini yaratish yo'lini tanladi! 🚀
+
+🔹 NIMA O'ZGARYAPTI:
+• Proprietary AI modellari — Microsoft o'z modellarini ichki ishlab chiqadi
+• Vertikal integratsiya — Office, Azure, Dynamics mahsulotlarida chuqur AI integratsiyasi
+• Global raqobat — Google, Meta, Amazon bilan kurash yangi bosqichga o'tadi
+
+🔹 DASTURCHILAR UCHUN:
+• Yangi API va SDK ekotizimi — integratsiya imkoniyatlari kengayadi
+• Hybrid deployment — on-premise, cloud va hybrid variantlar
+• Developer experience — GitHub Copilot, Azure AI Studio yangi darajada
+
+🔹 TA'SIRI:
+• Biznes: yangi monetizatsiya modellari va litsenziya strategiyalari
+• Texnologiya: ma'lumotlar suverenitetini ta'minlash va mustaqillik
+• Ekotizim: yangi hamkorliklar va innovatsion yechimlar
+
+Bu — AI sanoatida mustaqil platformalar davri boshlanishi! Global texnologiya gigantlari o'z yo'llarini tanlashyapti.
+
+#Microsoft #AI #ArtificialIntelligence #TechNews #Innovation #CloudComputing #Azure #ITnews 🔥`;
+
+    document.getElementById('copyBtn').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(telegramPost);
+        const btn = document.getElementById('copyBtn');
+        const originalText = btn.textContent;
+        btn.textContent = '✓ Nusxa Olindi!';
+        btn.style.backgroundColor = '#10b981';
+        setTimeout(() => {
+          btn.textContent = originalText;
+          btn.className = 'px-6 py-3 rounded-xl gradient-accent text-white font-bold shadow-lg hover:shadow-xl transition-all hover:scale-105';
+        }, 3000);
+      } catch (e) {
+        alert('Clipboardga yozib bo\'lmadi. Iltimos, matni qo\'lda nusxalang.');
+      }
+    });
+    
+    // Share functionality
+    document.getElementById('shareBtn').addEventListener('click', async () => {
+      if (navigator.share) {
+        try {
+          await navigator.share({
+            title: 'Microsoft: AI Strategiyasida Revolyutsion O\'zgarish',
+            text: 'Microsoft o\'zining AI strategiyasini yangiladi — OpenAIdan mustaqil yo\'nalish!',
+            url: window.location.href
+          });
+        } catch (e) {
+          console.log('Share cancelled or failed');
+        }
+      } else {
+        alert('Brauzeringiz ulashish funksiyasini qo\'llab-quvvatlamaydi. Havolani nusxalash uchun URL ni ko\'chiring.');
+      }
+    });
+    
+    // Dynamic date
+    const dateEl = document.getElementById('dateText');
+    const now = new Date();
+    const months = ['Yanvar', 'Fevral', 'Mart', 'Aprel', 'May', 'Iyun', 'Iyul', 'Avgust', 'Sentabr', 'Oktabr', 'Noyabr', 'Dekabr'];
+    dateEl.textContent = `${now.getDate()} ${months[now.getMonth()]}, ${now.getFullYear()}`;
+    
+    // Add scroll animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+    
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+    
+    // Observe all cards
+    ['card1', 'card2', 'impactCard1', 'impactCard2', 'impactCard3', 'tipCard1', 'tipCard2', 'tipCard3', 'tipCard4'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+      }
+    });
+  </script>
+</body>
+</html>
